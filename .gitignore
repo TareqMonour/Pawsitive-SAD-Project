@@ -1,0 +1,21 @@
+# Local editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment and generated dependencies
+.env
+.env.*
+!.env.example
+/vendor/
+/node_modules/
+*.log
+
+# Database dumps contain personal data and credentials
+*.sql
+
+# Runtime user uploads
+/uploads/*
+!/uploads/.gitkeep
+/images/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]*
